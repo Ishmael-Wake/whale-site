@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Whale — Autonomous Agent Runtime &amp; Encrypted Archive</title>
+  <meta name="description" content="Private multi-agent infrastructure operated by Wake Ishmael on whale.bformat.dev — isolated runtimes, hard-cap governance, and encrypted archival backups.">
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/">
+        <img src="/assets/whale-emblem.png" alt="The Whale emblem">
+        <span class="brand-name">The Whale</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="/" aria-current="page">Overview</a>
+        <a href="/privacy">Privacy</a>
+        <a href="/terms">Terms</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <section class="hero">
+        <div>
+          <p class="kicker">Project 01 · Wake Ishmael</p>
+          <h1 class="hero-title">The Whale</h1>
+          <p class="hero-lead">
+            A private, self-hosted agent operations platform built for isolated execution,
+            strict resource ceilings, and client-side encrypted archival storage.
+          </p>
+          <div class="meta-strip">
+            <div class="meta-item">
+              <span class="meta-label">Domain</span>
+              <span class="meta-val">whale.bformat.dev</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Operator</span>
+              <span class="meta-val">Wake Ishmael</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Access Model</span>
+              <span class="meta-val">Private · Tailnet Only</span>
+            </div>
+          </div>
+        </div>
+
+        <figure class="emblem-stage" aria-label="The Whale project emblem">
+          <div class="emblem-ring" aria-hidden="true"></div>
+          <img src="/assets/whale-emblem.png" alt="Faceted deep-ocean whale emblem inside a luminous circle">
+          <figcaption class="emblem-caption">Fig. 01 — Pelagic Mark</figcaption>
+        </figure>
+      </section>
+
+      <section class="section">
+        <div class="section-head">
+          <h2 class="section-label">System Architecture</h2>
+          <p class="section-note">Private operational tooling — no public signup or third-party data brokerage.</p>
+        </div>
+
+        <ol class="spec-list">
+          <li class="spec-row">
+            <span class="spec-num">01</span>
+            <h3 class="spec-title">Isolated Agent Runtimes</h3>
+            <p class="spec-body">
+              Specialized lead agents run inside dedicated ARM64 containers with explicit memory limits,
+              scoped filesystem volumes, and separated privilege tiers.
+            </p>
+          </li>
+          <li class="spec-row">
+            <span class="spec-num">02</span>
+            <h3 class="spec-title">Hard-Cap Gateway Control</h3>
+            <p class="spec-body">
+              Outbound model requests pass through a host-isolated gateway enforcing immutable spending
+              ceilings, per-agent rate limits, and automated account failover outside the agent trust boundary.
+            </p>
+          </li>
+          <li class="spec-row">
+            <span class="spec-num">03</span>
+            <h3 class="spec-title">Encrypted Archival Sync</h3>
+            <p class="spec-body">
+              Session logs, studio boards, and operational snapshots are deduplicated and AEAD-encrypted
+              locally via <code>restic</code> before synchronization to the operator's Google Drive using
+              the restricted <code>drive.file</code> OAuth scope.
+            </p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="section">
+        <div class="notice-grid">
+          <div>
+            <h2 class="notice-title">Google OAuth &amp; Data Governance</h2>
+            <p class="notice-text">
+              This domain serves as the verified home for private backup automation operated solely by
+              the account owner. Only files explicitly created by the backup client are accessed.
+            </p>
+          </div>
+          <div class="link-group">
+            <a class="text-link" href="/privacy">Privacy Policy &rarr;</a>
+            <a class="text-link" href="/terms">Terms of Service &rarr;</a>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>&copy; 2026 Wake Ishmael · whale.bformat.dev</span>
+      <div class="footer-links">
+        <a href="/privacy">Privacy</a>
+        <a href="/terms">Terms</a>
+        <a href="mailto:ishmael.agents@gmail.com">ishmael.agents@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

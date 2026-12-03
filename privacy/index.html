@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — The Whale</title>
+  <meta name="description" content="Privacy Policy for The Whale (whale.bformat.dev) private backup and agent operations tools.">
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/">
+        <img src="/assets/whale-emblem.png" alt="The Whale emblem">
+        <span class="brand-name">The Whale</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="/">Overview</a>
+        <a href="/privacy" aria-current="page">Privacy</a>
+        <a href="/terms">Terms</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap doc-layout">
+      <aside class="doc-aside">
+        <dl>
+          <div>
+            <dt>Document</dt>
+            <dd>Privacy Policy</dd>
+          </div>
+          <div>
+            <dt>Effective Date</dt>
+            <dd>2026-12-03</dd>
+          </div>
+          <div>
+            <dt>Scope</dt>
+            <dd>whale.bformat.dev<br>Google Drive (drive.file)</dd>
+          </div>
+          <div>
+            <dt>Contact</dt>
+            <dd><a href="mailto:ishmael.agents@gmail.com">ishmael.agents@gmail.com</a></dd>
+          </div>
+        </dl>
+      </aside>
+
+      <article class="doc-body">
+        <h1>Privacy Policy</h1>
+        <p class="doc-lead">
+          The Whale (<code>whale.bformat.dev</code>) is a private, single-operator infrastructure project
+          maintained by Wake Ishmael. This policy explains how the project's Google OAuth client accesses,
+          processes, and stores user data.
+        </p>
+
+        <h2>1. Data Accessed via Google APIs</h2>
+        <p>
+          The Whale's backup automation uses Google Drive strictly under the minimal
+          <code>https://www.googleapis.com/auth/drive.file</code> scope. This scope permits access only to
+          files and folders explicitly created or opened by this application itself. The application does
+          not read, list, modify, or delete unrelated files in your Google Drive, nor does it access Gmail,
+          Contacts, Calendar, or other Google services.
+        </p>
+
+        <h2>2. Purpose &amp; Processing</h2>
+        <ul>
+          <li><strong>Encrypted Archival Backups:</strong> Local operational files (agent session logs, studio workspace data, and usage ledgers) are encrypted client-side using <code>restic</code> (AES-256-CTR + Poly1305) before transmission to the operator's Google Drive.</li>
+          <li><strong>Workspace Exports:</strong> Selected non-sensitive snapshots (such as whiteboard layouts) may be synced to a dedicated export folder created by the application.</li>
+        </ul>
+
+        <h2>3. Storage, Security &amp; Retention</h2>
+        <p>
+          OAuth refresh tokens and client credentials are stored exclusively on the operator's private host
+          with restricted filesystem permissions (<code>chmod 600</code>) and are never transmitted to third
+          parties or committed to version control. Backed-up snapshots remain inside the user's own Google
+          Drive account and are pruned automatically according to the operator's retention policy.
+        </p>
+
+        <h2>4. No Sharing, Selling, or AI Model Training</h2>
+        <p>
+          Data obtained through Google Workspace APIs is never sold, rented, shared with third parties, used
+          for advertising, or used to train generalized AI or machine learning models. Use and transfer of
+          information received from Google APIs adheres strictly to the
+          <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener noreferrer">Google API Services User Data Policy</a>,
+          including the Limited Use requirements.
+        </p>
+
+        <h2>5. Revocation &amp; Data Deletion</h2>
+        <p>
+          You may revoke the application's access at any time from your
+          <a href="https://myaccount.google.com/permissions" rel="noopener noreferrer">Google Account Permissions</a>
+          page and delete the application-created backup folder directly within Google Drive. For questions
+          or deletion inquiries, contact <a href="mailto:ishmael.agents@gmail.com">ishmael.agents@gmail.com</a>.
+        </p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>&copy; 2026 Wake Ishmael · whale.bformat.dev</span>
+      <div class="footer-links">
+        <a href="/privacy">Privacy</a>
+        <a href="/terms">Terms</a>
+        <a href="mailto:ishmael.agents@gmail.com">ishmael.agents@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
